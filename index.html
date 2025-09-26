@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>JOGO DA MEMÓRIA DOS PROJETOS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="name-screen">
+    <h1>JOGO DA MEMÓRIA DOS PROJETOS</h1>
+    <div class="player-input gate">
+      <label for="player-name-gate">Insira o seu nome:</label>
+      <input id="player-name-gate" type="text" placeholder="Seu nome" maxlength="24" autofocus>
+      <button id="confirm-name" class="start">✅ Confirmar</button>
+<div id="leaderboard-intro" class="leaderboard" style="margin-top:20px;">
+  <h3>🏁 Top 10 Melhores Jogadores</h3>
+  <ol id="leaderboard-list-intro"></ol>
+</div>
+    </div>
+  </div>
+  <div id="start-screen" style="display:none;">
+    <h1>JOGO DA MEMÓRIA DOS PROJETOS</h1>
+    <button id="start-button" class="start">🎮 Iniciar Jogo</button>
+  </div>
+
+  <div id="game-screen" style="display:none;">
+    <h1>JOGO DA MEMÓRIA DOS PROJETOS</h1>
+    <div id="hud"><div id="timer">Memorize em: <span id="countdown">5</span> segundos</div><div id="attempts">Tentativas: <span id="attempts-count">0</span></div></div>
+    <div class="game-board" id="board"></div>
+    <button id="restart" class="restart">🔄 Reiniciar</button>
+  </div>
+
+  <div id="victory-screen">
+    <div class="victory-modal">
+      <div class="trophy">🏆</div>
+      <h2>Você Venceu!</h2>
+      <p class="placement" id="placement-rank"></p>
+      <p class="placement" id="placement-congrats"></p>
+      <p class="victory-stats">Tentativas: <span id="final-attempts">0</span></p>
+      <div id="leaderboard" class="leaderboard">
+        <h3>🏁 Top 10 Melhores Jogadores</h3>
+        <ol id="leaderboard-list"></ol>
+      </div>
+      <div class="victory-actions">
+  <button id="restart-victory" class="restart primary">🔁 Jogar Novamente</button>
+  <button id="reset-leaderboard" class="restart danger">🗑️ Resetar Ranking Geral</button>
+</div>
+    </div>
+    <div class="confetti"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
